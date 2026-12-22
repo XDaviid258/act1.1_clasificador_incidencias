@@ -1,0 +1,201 @@
+texto,categoria
+no me conecta la VPN desde casa,Red
+el wifi de la sala de reuniones no funciona,Red
+internet va muy lento desde esta mañana,Red
+se corta la conexión cada pocos minutos,Red
+no tengo acceso a la red de la oficina,Red
+el cable de red no da señal,Red
+no puedo entrar en ninguna página web,Red
+la VPN se desconecta sola a los diez minutos,Red
+el portátil no encuentra el wifi de la empresa,Red
+me sale un aviso de conexión limitada,Red
+no llego a la carpeta compartida del servidor,Red
+la videollamada se corta porque la conexión es mala,Red
+desde la segunda planta no hay cobertura wifi,Red
+sin internet en todo el departamento,Red
+error de DNS al abrir cualquier web,Red
+la conexión remota al servidor da tiempo de espera agotado,Red
+el router de la oficina tiene una luz roja,Red
+las descargas van lentísimas hoy,Red
+no me asigna dirección IP,Red
+hay un conflicto de direcciones IP en mi equipo,Red
+la roseta de mi mesa no tiene conexión,Red
+el móvil de empresa no se conecta al wifi,Red
+no carga la intranet desde fuera de la oficina,Red
+se cae la red cuando nos conectamos muchos,Red
+no puedo hacer ping al servidor de archivos,Red
+el switch del armario está apagado,Red
+la unidad de red aparece desconectada,Red
+el proxy bloquea una web que necesito para trabajar,Red
+la VPN pide actualizar el certificado y no conecta,Red
+tengo wifi pero no navega,Red
+el teletrabajo no va porque la VPN no responde,Red
+necesito una toma de red en el despacho nuevo,Red
+la señal wifi es muy débil en el almacén,Red
+todas las webs tardan mucho en abrir,Red
+estoy sin línea desde que cambiaron el router,Red
+el firewall no me deja conectar con un proveedor,Red
+pierdo paquetes en las llamadas por internet,Red
+el ordenador dice que no hay conexión a internet,Red
+la red de invitados no aparece en la lista,Red
+no puedo conectarme al servidor desde el hotel,Red
+el portátil no enciende,Hardware
+la pantalla se queda en negro al arrancar,Hardware
+el ratón no responde,Hardware
+se me ha roto una tecla del teclado,Hardware
+el ordenador hace mucho ruido,Hardware
+la batería del portátil dura muy poco,Hardware
+el monitor parpadea todo el rato,Hardware
+el equipo se calienta mucho y se apaga,Hardware
+el cargador del portátil no carga,Hardware
+no se oye nada por los altavoces,Hardware
+el micrófono de los auriculares no funciona,Hardware
+la cámara web no se ve,Hardware
+el disco duro hace un ruido raro,Hardware
+he derramado café sobre el teclado,Hardware
+el puerto USB no reconoce el pendrive,Hardware
+necesito un segundo monitor para mi puesto,Hardware
+la pantalla tiene una raya vertical,Hardware
+el ordenador se reinicia solo sin avisar,Hardware
+el ventilador suena muy fuerte,Hardware
+el portátil se ha caído y la bisagra está rota,Hardware
+la torre pita al encenderla y no arranca,Hardware
+el ratón inalámbrico pierde la conexión,Hardware
+la base de conexión no detecta los monitores,Hardware
+necesito más memoria RAM en el equipo,Hardware
+el panel táctil del portátil no va,Hardware
+el monitor no recibe señal,Hardware
+la pantalla táctil no responde,Hardware
+el teclado escribe letras repetidas,Hardware
+el botón de encendido está hundido,Hardware
+el proyector de la sala no da imagen,Hardware
+el cable HDMI no funciona,Hardware
+la tableta de la empresa tiene el cristal roto,Hardware
+sale pantalla azul y se apaga el ordenador,Hardware
+el lector de tarjetas del equipo no lee,Hardware
+los auriculares solo suenan por un lado,Hardware
+la batería está hinchada,Hardware
+el disco externo no aparece al conectarlo,Hardware
+mi ordenador es muy viejo y tarda mucho en arrancar,Hardware
+huele a quemado cerca de la torre,Hardware
+necesito cambiar el ratón porque falla el clic,Hardware
+Excel se cierra solo al abrir un archivo,Software
+necesito instalar un programa de diseño,Software
+Word no guarda los cambios,Software
+el navegador se queda colgado,Software
+Outlook no abre,Software
+la actualización de Windows da error,Software
+el programa de facturación no arranca,Software
+me sale un error al abrir un PDF,Software
+Teams se queda en blanco al iniciar,Software
+la aplicación de nóminas va muy lenta,Software
+necesito la licencia de Photoshop,Software
+el antivirus bloquea un programa que necesito,Software
+Excel dice que el archivo está dañado,Software
+no se abre el archivo adjunto con ningún programa,Software
+quiero actualizar Office a la última versión,Software
+la aplicación muestra un mensaje de error inesperado,Software
+el ERP no carga los pedidos,Software
+se ha desinstalado el lector de PDF,Software
+una macro de Excel ha dejado de funcionar,Software
+el correo no sincroniza los mensajes nuevos,Software
+el programa se queda bloqueado al guardar,Software
+ha caducado la licencia del antivirus,Software
+no puedo instalar la aplicación porque pide una versión más nueva,Software
+PowerPoint no reproduce los vídeos,Software
+el calendario de Outlook no muestra las reuniones,Software
+la aplicación está en inglés y la necesito en español,Software
+Windows no termina de actualizarse,Software
+al exportar el informe el programa falla,Software
+el CRM muestra datos antiguos,Software
+la extensión del navegador ha desaparecido,Software
+necesito Visual Studio Code en mi equipo,Software
+las fórmulas de la hoja de cálculo no se recalculan,Software
+el programa de contabilidad da error al generar el balance,Software
+Teams no comparte la pantalla,Software
+el editor de texto cambia el formato del documento,Software
+la aplicación del almacén se cierra sin avisar,Software
+falta una librería al ejecutar el programa,Software
+la base de datos devuelve un error en la consulta,Software
+el escritorio ha perdido todos los iconos,Software
+necesito desinstalar un programa que ya no uso,Software
+he olvidado mi contraseña,Cuentas y accesos
+mi cuenta está bloqueada,Cuentas y accesos
+no puedo iniciar sesión en el ordenador,Cuentas y accesos
+necesito permisos para una carpeta de contabilidad,Cuentas y accesos
+mi usuario no existe en el sistema,Cuentas y accesos
+ha caducado mi contraseña y no me deja cambiarla,Cuentas y accesos
+no me llega el código de verificación,Cuentas y accesos
+hay que crear una cuenta para un compañero nuevo,Cuentas y accesos
+no tengo acceso al programa de recursos humanos,Cuentas y accesos
+dice que el usuario o la contraseña son incorrectos,Cuentas y accesos
+quiero cambiar la contraseña del correo,Cuentas y accesos
+me pide permisos de administrador,Cuentas y accesos
+hay que dar de baja el usuario de una persona que se ha ido,Cuentas y accesos
+he cambiado de móvil y no funciona la doble autenticación,Cuentas y accesos
+acceso denegado al abrir la carpeta del proyecto,Cuentas y accesos
+mi cuenta se bloquea todos los días,Cuentas y accesos
+necesito acceso al buzón compartido de ventas,Cuentas y accesos
+no puedo entrar en mi correo porque no acepta la clave,Cuentas y accesos
+el PIN de Windows no funciona,Cuentas y accesos
+necesito que mi compañera pueda ver mis documentos,Cuentas y accesos
+he introducido mal la clave tres veces y se ha bloqueado,Cuentas y accesos
+mi perfil no tiene permiso para aprobar pedidos,Cuentas y accesos
+creo que alguien ha entrado en mi cuenta,Cuentas y accesos
+me he cambiado de departamento y necesito otros permisos,Cuentas y accesos
+no puedo restablecer la contraseña desde la web,Cuentas y accesos
+la tarjeta de identificación no me deja iniciar sesión,Cuentas y accesos
+necesito un usuario temporal para un becario,Cuentas y accesos
+el sistema no reconoce mis credenciales,Cuentas y accesos
+quiero quitar el acceso a un proveedor externo,Cuentas y accesos
+la sesión caduca cada cinco minutos,Cuentas y accesos
+mi nombre de usuario está mal escrito,Cuentas y accesos
+solo puedo leer los archivos y necesito editarlos,Cuentas y accesos
+no recuerdo la clave de la VPN,Cuentas y accesos
+la aplicación me dice que no estoy autorizado,Cuentas y accesos
+necesito acceso de administrador en mi portátil,Cuentas y accesos
+el enlace para recuperar la contraseña no funciona,Cuentas y accesos
+mi cuenta aparece como desactivada,Cuentas y accesos
+he vuelto de vacaciones y no puedo entrar con mi usuario,Cuentas y accesos
+necesito entrar en la intranet y me rechaza el usuario,Cuentas y accesos
+hay que ampliar los permisos del equipo de marketing,Cuentas y accesos
+la impresora no imprime a color,Impresoras
+hay un atasco de papel en la impresora,Impresoras
+no queda tóner,Impresoras
+no me aparece la impresora de la planta,Impresoras
+las hojas salen en blanco,Impresoras
+el escáner no envía los documentos al correo,Impresoras
+la impresora sale como desconectada,Impresoras
+imprime con rayas negras,Impresoras
+los trabajos se quedan en la cola de impresión,Impresoras
+necesito cartuchos de tinta,Impresoras
+la impresora hace ruido y no coge el papel,Impresoras
+no puedo imprimir a doble cara,Impresoras
+la multifunción muestra un código de error,Impresoras
+el documento sale cortado al imprimirlo,Impresoras
+quiero añadir la impresora nueva a mi equipo,Impresoras
+la impresora imprime muy lento,Impresoras
+las fotocopias salen borrosas,Impresoras
+no se puede escanear a la carpeta compartida,Impresoras
+la bandeja del papel está rota,Impresoras
+imprime símbolos raros en lugar del texto,Impresoras
+la impresora pide un código para imprimir,Impresoras
+sale todo en tamaño A3 y lo quiero en A4,Impresoras
+la impresora wifi no se encuentra,Impresoras
+falta papel en la impresora de recepción,Impresoras
+la tinta se corre al tocar la hoja,Impresoras
+al imprimir un PDF no sale nada,Impresoras
+la impresora de etiquetas no funciona,Impresoras
+el alimentador del escáner se atasca,Impresoras
+las páginas salen arrugadas,Impresoras
+hay que cambiar el tambor de la impresora,Impresoras
+mi documento se imprime en otra planta,Impresoras
+la pantalla de la fotocopiadora no responde,Impresoras
+no puedo cancelar una impresión,Impresoras
+los colores impresos no se parecen a los de la pantalla,Impresoras
+el escáner deja una línea en todas las páginas,Impresoras
+el controlador de la impresora da error,Impresoras
+la impresora se apaga sola,Impresoras
+la copiadora no grapa los documentos,Impresoras
+solo imprime la primera página,Impresoras
+necesito una impresora para el despacho,Impresoras
