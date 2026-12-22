@@ -1,0 +1,8 @@
+[project]
+name = "act1-1-clasificador-incidencias"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
